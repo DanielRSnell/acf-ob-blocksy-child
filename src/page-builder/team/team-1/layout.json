@@ -1,0 +1,275 @@
+{
+    "key": "layout_team_1",
+    "name": "team-1",
+    "label": "Team Section",
+    "display": "block",
+    "category": "Team Sections",
+    "sub_fields": [
+        {
+            "key": "field_team_section_title",
+            "label": "Section Title",
+            "name": "section_title",
+            "type": "text",
+            "instructions": "Main title for the team section",
+            "required": 0,
+            "default_value": "",
+            "placeholder": "Meet Our Team",
+            "maxlength": "",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_team_section_subtitle",
+            "label": "Section Subtitle",
+            "name": "section_subtitle",
+            "type": "textarea",
+            "instructions": "Optional subtitle or description for the team section",
+            "required": 0,
+            "default_value": "",
+            "placeholder": "Get to know the people behind our success...",
+            "maxlength": "",
+            "rows": 3,
+            "new_lines": "",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_team_members",
+            "label": "Team Members",
+            "name": "team_members",
+            "type": "repeater",
+            "instructions": "Add team members (recommended: 3-8 members)",
+            "required": 0,
+            "layout": "block",
+            "min": 1,
+            "max": 12,
+            "collapsed": "field_member_name",
+            "button_label": "Add Team Member",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_member_photo",
+                    "label": "Member Photo",
+                    "name": "photo",
+                    "type": "group",
+                    "instructions": "Upload a photo of the team member",
+                    "required": 0,
+                    "layout": "block",
+                    "acfe_seamless_style": 0,
+                    "acfe_group_modal": 0,
+                    "sub_fields": [
+                        {
+                            "key": "field_member_photo_type",
+                            "label": "Type",
+                            "name": "type",
+                            "type": "radio",
+                            "instructions": "",
+                            "required": 0,
+                            "choices": {
+                                "Media Select": "Media Select",
+                                "Relative Path": "Relative Path",
+                                "External Url": "External Url"
+                            },
+                            "default_value": "",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "other_choice": 0,
+                            "layout": "vertical",
+                            "save_other_choice": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_member_photo_select",
+                            "label": "Select",
+                            "name": "select",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_member_photo_type",
+                                        "operator": "==contains",
+                                        "value": "Media Select"
+                                    }
+                                ]
+                            ],
+                            "return_format": "array",
+                            "library": "all",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "800",
+                            "max_height": "800",
+                            "max_size": "",
+                            "mime_types": "jpg,jpeg,png,gif,webp",
+                            "preview_size": "medium",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_member_photo_path",
+                            "label": "Path",
+                            "name": "path",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_member_photo_type",
+                                        "operator": "==contains",
+                                        "value": "Path"
+                                    }
+                                ]
+                            ],
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_member_photo_external",
+                            "label": "External Media",
+                            "name": "external_media",
+                            "type": "url",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_member_photo_type",
+                                        "operator": "==contains",
+                                        "value": "External Url"
+                                    }
+                                ]
+                            ],
+                            "default_value": "",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "wrapper": {
+                        "width": "30",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                },
+                {
+                    "key": "field_member_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "instructions": "Full name of the team member",
+                    "required": 1,
+                    "default_value": "",
+                    "placeholder": "John Doe",
+                    "maxlength": 100,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                },
+                {
+                    "key": "field_member_position",
+                    "label": "Position",
+                    "name": "position",
+                    "type": "text",
+                    "instructions": "Job title or position",
+                    "required": 1,
+                    "default_value": "",
+                    "placeholder": "Senior Developer",
+                    "maxlength": 100,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                },
+                {
+                    "key": "field_member_bio",
+                    "label": "Bio",
+                    "name": "bio",
+                    "type": "textarea",
+                    "instructions": "Brief biography or description",
+                    "required": 0,
+                    "default_value": "",
+                    "placeholder": "Brief description of experience and expertise...",
+                    "maxlength": 500,
+                    "rows": 3,
+                    "new_lines": "",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                },
+                {
+                    "key": "field_member_email",
+                    "label": "Email",
+                    "name": "email",
+                    "type": "email",
+                    "instructions": "Contact email (optional)",
+                    "required": 0,
+                    "default_value": "",
+                    "placeholder": "john@company.com",
+                    "wrapper": {
+                        "width": "25",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                },
+                {
+                    "key": "field_member_linkedin",
+                    "label": "LinkedIn URL",
+                    "name": "linkedin",
+                    "type": "url",
+                    "instructions": "LinkedIn profile URL (optional)",
+                    "required": 0,
+                    "default_value": "",
+                    "placeholder": "https://linkedin.com/in/johndoe",
+                    "wrapper": {
+                        "width": "25",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_team_members"
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "min": "",
+    "max": ""
+}

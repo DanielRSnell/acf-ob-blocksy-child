@@ -1,0 +1,408 @@
+{
+    "key": "layout_hero_2",
+    "name": "hero-2",
+    "label": "Hero Section (Product Showcase)",
+    "display": "block",
+    "category": "Hero Sections",
+    "sub_fields": [
+        {
+            "key": "field_hero2_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Main hero headline",
+            "required": 1,
+            "default_value": "Exquisite design combined with functionalities",
+            "placeholder": "Exquisite design combined with functionalities",
+            "maxlength": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero2_description",
+            "label": "Description",
+            "name": "description",
+            "type": "textarea",
+            "instructions": "Supporting description text",
+            "required": 0,
+            "default_value": "Pellentesque ullamcorper dignissim condimentum volutpat consequat mauris nunc lacinia quis.",
+            "placeholder": "Supporting description...",
+            "maxlength": "",
+            "rows": 3,
+            "new_lines": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero2_expert_avatars",
+            "label": "Expert Avatars",
+            "name": "expert_avatars",
+            "type": "repeater",
+            "instructions": "Add expert team member avatars",
+            "required": 0,
+            "min": 1,
+            "max": 5,
+            "layout": "table",
+            "button_label": "Add Expert",
+            "sub_fields": [
+                {
+                    "key": "field_expert_avatar",
+                    "label": "Avatar Image",
+                    "name": "avatar",
+                    "type": "group",
+                    "instructions": "Expert avatar image",
+                    "required": 1,
+                    "layout": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_expert_media_type",
+                            "label": "Media Type",
+                            "name": "media_type",
+                            "type": "select",
+                            "choices": {
+                                "Media Select": "Media Select",
+                                "Relative Path": "Relative Path",
+                                "External URL": "External URL"
+                            },
+                            "default_value": "Media Select",
+                            "multiple": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "return_format": "value",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "33.33",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_expert_media_select",
+                            "label": "Select Image",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "array",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_expert_media_type",
+                                        "operator": "==",
+                                        "value": "Media Select"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_expert_relative_path",
+                            "label": "Relative Path",
+                            "name": "path",
+                            "type": "text",
+                            "placeholder": "/wp-content/uploads/image.jpg",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_expert_media_type",
+                                        "operator": "==",
+                                        "value": "Relative Path"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_expert_external_url",
+                            "label": "External URL",
+                            "name": "url",
+                            "type": "url",
+                            "placeholder": "https://example.com/image.jpg",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_expert_media_type",
+                                        "operator": "==",
+                                        "value": "External URL"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_expert_name",
+                    "label": "Expert Name",
+                    "name": "name",
+                    "type": "text",
+                    "placeholder": "Expert Name",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero2_expert_text",
+            "label": "Expert Contact Text",
+            "name": "expert_text",
+            "type": "text",
+            "instructions": "Text displayed next to expert avatars",
+            "required": 0,
+            "default_value": "Contact with our expert",
+            "placeholder": "Contact with our expert",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero2_cta_button",
+            "label": "Call to Action Button",
+            "name": "cta_button",
+            "type": "group",
+            "instructions": "Main call to action button",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hero2_cta_text",
+                    "label": "Button Text",
+                    "name": "text",
+                    "type": "text",
+                    "default_value": "Shop Now",
+                    "placeholder": "Shop Now",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_hero2_cta_url",
+                    "label": "Button URL",
+                    "name": "url",
+                    "type": "url",
+                    "placeholder": "https://example.com",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero2_products",
+            "label": "Featured Products",
+            "name": "products",
+            "type": "repeater",
+            "instructions": "Add featured product cards",
+            "required": 0,
+            "min": 1,
+            "max": 4,
+            "layout": "table",
+            "button_label": "Add Product",
+            "sub_fields": [
+                {
+                    "key": "field_product_image",
+                    "label": "Product Image",
+                    "name": "image",
+                    "type": "group",
+                    "instructions": "Product showcase image",
+                    "required": 1,
+                    "layout": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_product_media_type",
+                            "label": "Media Type",
+                            "name": "media_type",
+                            "type": "select",
+                            "choices": {
+                                "Media Select": "Media Select",
+                                "Relative Path": "Relative Path",
+                                "External URL": "External URL"
+                            },
+                            "default_value": "Media Select",
+                            "multiple": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "return_format": "value",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "33.33",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_product_media_select",
+                            "label": "Select Image",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "array",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_product_media_type",
+                                        "operator": "==",
+                                        "value": "Media Select"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_product_relative_path",
+                            "label": "Relative Path",
+                            "name": "path",
+                            "type": "text",
+                            "placeholder": "/wp-content/uploads/product.jpg",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_product_media_type",
+                                        "operator": "==",
+                                        "value": "Relative Path"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_product_external_url",
+                            "label": "External URL",
+                            "name": "url",
+                            "type": "url",
+                            "placeholder": "https://example.com/product.jpg",
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_product_media_type",
+                                        "operator": "==",
+                                        "value": "External URL"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "66.66",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_product_name",
+                    "label": "Product Name",
+                    "name": "name",
+                    "type": "text",
+                    "required": 1,
+                    "placeholder": "Product Name",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_product_price",
+                    "label": "Product Price",
+                    "name": "price",
+                    "type": "text",
+                    "required": 1,
+                    "placeholder": "$199",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_product_url",
+                    "label": "Product URL",
+                    "name": "url",
+                    "type": "url",
+                    "placeholder": "https://example.com/product",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_product_badge",
+                    "label": "Product Badge",
+                    "name": "badge",
+                    "type": "text",
+                    "instructions": "Optional badge text (e.g., '25% OFF', 'New')",
+                    "placeholder": "25% OFF",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "min": "",
+    "max": ""
+}

@@ -1,0 +1,29 @@
+
+@layer theme, base, components;
+
+:is(#main-container .page .page-builder-sections, #main-container .page .page-builder-sections *) {
+    @import "tailwindcss/theme.css" layer(theme);
+}
+
+/* Import utilities outside of layers for maximum specificity */
+:is(#main-container .page .page-builder-sections, #main-container .page .page-builder-sections *) {
+    @import "tailwindcss/utilities.css";
+}
+
+
+@source "../page-builder/**/**/*.php";
+@source "../page-builder/**/**/*.twig";
+@source "../page-builder/**/**/*.css";
+
+
+@import "./gradients.css";
+
+
+/* .container for utils needs to update below */
+
+    .theme-container {
+        max-width: var(--theme-normal-container-max-width);
+        width: 100%;
+        margin: 0 auto;
+        padding-inline: var(--theme-content-spacing);
+    }

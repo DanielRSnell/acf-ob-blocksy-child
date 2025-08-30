@@ -1,0 +1,15 @@
+{
+  "name": "blocksy-child",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:tailwind": "npx @tailwindcss/cli -i ./src/assets/styles/tailwind.css -o ./production/tailwind.min.css --minify",
+    "watch:tailwind": "npx @tailwindcss/cli -i ./src/assets/styles/tailwind.css -o ./production/tailwind.min.css --watch --minify",
+    "dev:tailwind": "npm run watch:tailwind"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

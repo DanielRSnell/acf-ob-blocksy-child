@@ -1,0 +1,8 @@
+{
+    "name": "blocksy/blocksy-child",
+    "description": "Blocksy child theme with Timber",
+    "type": "wordpress-theme",
+    "require": {
+        "timber/timber": "^2.3"
+    }
+}

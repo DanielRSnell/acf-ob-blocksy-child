@@ -1,0 +1,239 @@
+{
+    "key": "group_editor_controls",
+    "title": "Page Controls",
+    "fields": [
+        {
+            "key": "field_enable_gutenberg",
+            "label": "Enable Gutenberg Editor",
+            "name": "enable_gutenberg",
+            "type": "true_false",
+            "instructions": "Enable the Gutenberg block editor for this page. When disabled, the page will use only the Page Builder.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Enabled",
+            "ui_off_text": "Disabled",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_content_editor",
+            "label": "Enable Content Editor",
+            "name": "enable_content_editor",
+            "type": "true_false",
+            "instructions": "Show the standard WordPress content editor. This appears below the Gutenberg editor if both are enabled.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_excerpt",
+            "label": "Enable Excerpt",
+            "name": "enable_excerpt",
+            "type": "true_false",
+            "instructions": "Show the excerpt meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_discussions",
+            "label": "Enable Discussions",
+            "name": "enable_discussions",
+            "type": "true_false",
+            "instructions": "Show the discussion settings (comments/trackbacks) for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_comments",
+            "label": "Enable Comments Meta",
+            "name": "enable_comments",
+            "type": "true_false",
+            "instructions": "Show the comments meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_slug",
+            "label": "Enable Slug",
+            "name": "enable_slug",
+            "type": "true_false",
+            "instructions": "Show the slug meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_revisions",
+            "label": "Enable Revisions",
+            "name": "enable_revisions",
+            "type": "true_false",
+            "instructions": "Show the revisions meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_page_attributes",
+            "label": "Enable Page Attributes",
+            "name": "enable_page_attributes",
+            "type": "true_false",
+            "instructions": "Show the page attributes meta box (Parent, Template, Order) for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_author",
+            "label": "Enable Author",
+            "name": "enable_author",
+            "type": "true_false",
+            "instructions": "Show the author meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_enable_featured_image",
+            "label": "Enable Featured Image",
+            "name": "enable_featured_image",
+            "type": "true_false",
+            "instructions": "Show the featured image meta box for this page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui_on_text": "Visible",
+            "ui_off_text": "Hidden",
+            "ui": 1
+        },
+        {
+            "key": "field_editor_notes",
+            "label": "Editor Usage Notes",
+            "name": "editor_notes",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<div style=\"background: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px; margin: 10px 0;\">\n<h4 style=\"margin: 0 0 8px 0; color: #0073aa;\">💡 Editor Options</h4>\n<p style=\"margin: 0;\"><strong>Page Builder Only:</strong> Keep both options disabled for pure page builder pages.<br>\n<strong>Mixed Content:</strong> Enable Content Editor to add text above/below page builder sections.<br>\n<strong>Full Gutenberg:</strong> Enable Gutenberg for block-based editing with page builder sections.</p>\n</div>",
+            "new_lines": "",
+            "esc_html": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 999,
+    "position": "side",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "Control which editors are available for this page.",
+    "show_in_rest": 0,
+    "acfe_autosync": [
+        "json"
+    ],
+    "acfe_form": 0,
+    "acfe_display_title": "",
+    "acfe_meta": "",
+    "acfe_note": "",
+    "modified": 1756487800
+}

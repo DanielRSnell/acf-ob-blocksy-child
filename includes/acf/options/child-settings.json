@@ -1,0 +1,43 @@
+{
+    "key": "group_child_settings",
+    "title": "Child Settings",
+    "fields": [
+        {
+            "key": "field_tailwind_active",
+            "label": "Tailwind CSS Active",
+            "name": "tailwind_active",
+            "type": "true_false",
+            "instructions": "Enable this to use Tailwind CSS instead of individual component stylesheets.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Use Tailwind CSS for styling",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Active",
+            "ui_off_text": "Inactive"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "child-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0
+}

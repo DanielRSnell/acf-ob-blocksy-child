@@ -1,0 +1,42 @@
+{
+  "base": "http://woothatsfast.test",
+  "name": "WooThatsFast Development Site",
+  "description": "Local development site configuration for asset downloading",
+  "paths": {
+    "blocksy": {
+      "main_css": "/wp-content/themes/blocksy/static/bundle/main.min.css",
+      "global_css": "/wp-content/uploads/blocksy/css/global.css",
+      "theme_root": "/wp-content/themes/blocksy"
+    },
+    "uploads": "/wp-content/uploads",
+    "plugins": "/wp-content/plugins"
+  },
+  "download": {
+    "output_dir": "src/assets/llm",
+    "timeout": 30000,
+    "retry_count": 3,
+    "categories": {
+      "css": ["css"],
+      "js": ["js", "mjs"],
+      "images": ["png", "jpg", "jpeg", "gif", "svg", "webp"],
+      "fonts": ["woff", "woff2", "ttf", "eot", "otf"],
+      "other": ["*"]
+    }
+  },
+  "presets": {
+    "blocksy_essentials": [
+      "/wp-content/themes/blocksy/static/bundle/main.min.css",
+      "/wp-content/uploads/blocksy/css/global.css",
+      "/wp-content/themes/blocksy/static/bundle/main.js"
+    ],
+    "woocommerce": [
+      "/wp-content/themes/blocksy/static/bundle/woocommerce.min.css",
+      "/wp-content/plugins/woocommerce/assets/css/woocommerce.css"
+    ],
+    "wordpress_blocks": [
+      "/wp-includes/css/dist/block-library/style.min.css",
+      "/wp-includes/css/dist/block-library/theme.min.css",
+      "/wp-content/themes/blocksy/static/bundle/blocks.min.css"
+    ]
+  }
+}

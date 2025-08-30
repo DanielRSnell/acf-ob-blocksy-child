@@ -1,0 +1,598 @@
+{
+    "key": "group_page_builder_main",
+    "title": "Page Builder",
+    "fields": [
+        {
+            "key": "field_page_builder_flexible",
+            "label": "Page Builder",
+            "name": "page_builder",
+            "aria-label": "",
+            "type": "flexible_content",
+            "instructions": "Add and arrange sections to build your page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "acfe_flexible_advanced": 1,
+            "acfe_flexible_stylised_button": 1,
+            "acfe_flexible_layouts_templates": 1,
+            "acfe_flexible_layouts_previews": 1,
+            "acfe_flexible_layouts_previews_iframe": 1,
+            "acfe_flexible_layouts_previews_responsive": 1,
+            "acfe_flexible_layouts_thumbnails": 1,
+            "acfe_flexible_layouts_settings": 1,
+            "acfe_flexible_layouts_locations": 1,
+            "acfe_flexible_async": [
+                "layout"
+            ],
+            "acfe_flexible_add_actions": [
+                "title",
+                "toggle",
+                "copy",
+                "lock",
+                "close"
+            ],
+            "acfe_flexible_remove_button": [],
+            "acfe_flexible_modal_edit": {
+                "acfe_flexible_modal_edit_enabled": "1",
+                "acfe_flexible_modal_edit_size": "full"
+            },
+            "acfe_flexible_modal": {
+                "acfe_flexible_modal_enabled": "1",
+                "acfe_flexible_modal_title": "Add Section",
+                "acfe_flexible_modal_size": "xlarge",
+                "acfe_flexible_modal_col": "4",
+                "acfe_flexible_modal_categories": "1"
+            },
+            "acfe_flexible_grid": {
+                "acfe_flexible_grid_enabled": "0",
+                "acfe_flexible_grid_align": "center",
+                "acfe_flexible_grid_valign": "stretch",
+                "acfe_flexible_grid_wrap": false
+            },
+            "layouts": {
+                "layout_hero_1": {
+                    "key": "layout_hero_1",
+                    "name": "hero-1",
+                    "label": "Hero Section",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_hero_promo_text",
+                            "label": "Promo Text",
+                            "name": "promo_text",
+                            "type": "text",
+                            "instructions": "Optional promotional text that appears above the title",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "✨ Your Website Builder",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_hero_title",
+                            "label": "Title",
+                            "name": "title",
+                            "type": "text",
+                            "instructions": "Main hero headline",
+                            "required": 1,
+                            "default_value": "",
+                            "placeholder": "Amazing Product Title",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_hero_subheader",
+                            "label": "Subheader",
+                            "name": "subheader",
+                            "type": "textarea",
+                            "instructions": "Supporting text that appears below the title",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Brief description of your product or service...",
+                            "maxlength": "",
+                            "rows": 3,
+                            "new_lines": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_hero_buttons",
+                            "label": "Call-to-Action Buttons",
+                            "name": "buttons",
+                            "type": "repeater",
+                            "instructions": "Add action buttons (recommended: 1-2 buttons)",
+                            "required": 0,
+                            "layout": "table",
+                            "min": 0,
+                            "max": 3,
+                            "collapsed": "",
+                            "button_label": "Add Button",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_hero_button_text",
+                                    "label": "Button Text",
+                                    "name": "text",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "default_value": "",
+                                    "placeholder": "Get Started",
+                                    "maxlength": 50,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_hero_buttons"
+                                },
+                                {
+                                    "key": "field_hero_button_link",
+                                    "label": "Button URL",
+                                    "name": "link",
+                                    "type": "url",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "default_value": "",
+                                    "placeholder": "https:\/\/example.com",
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_hero_buttons"
+                                }
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_hero_image",
+                            "label": "Hero Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "Upload an image to display alongside the hero content",
+                            "required": 0,
+                            "return_format": "array",
+                            "library": "all",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "preview_size": "medium",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_render_template": "src\/page-builder\/hero\/hero-1\/template.php",
+                    "acfe_flexible_render_style": "src\/page-builder\/hero\/hero-1\/styles.css",
+                    "acfe_flexible_render_script": "src\/page-builder\/hero\/hero-1\/script.js",
+                    "acfe_flexible_category": "Hero Sections",
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_layout_locations": []
+                },
+                "layout_hero_2": {
+                    "key": "layout_hero_2",
+                    "name": "hero-2",
+                    "label": "Hero Section (Alternative)",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_hero2_title",
+                            "label": "Title",
+                            "name": "title",
+                            "type": "text",
+                            "instructions": "Main hero headline",
+                            "required": 1,
+                            "default_value": "",
+                            "placeholder": "Alternative Hero Layout",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_hero2_subtitle",
+                            "label": "Subtitle",
+                            "name": "subtitle",
+                            "type": "textarea",
+                            "instructions": "Supporting text for the alternative hero layout",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Supporting description...",
+                            "maxlength": "",
+                            "rows": 3,
+                            "new_lines": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_render_template": "src\/page-builder\/hero\/hero-2\/template.php",
+                    "acfe_flexible_render_style": "src\/page-builder\/hero\/hero-2\/styles.css",
+                    "acfe_flexible_render_script": "src\/page-builder\/hero\/hero-2\/script.js",
+                    "acfe_flexible_category": "Hero Sections",
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_layout_locations": []
+                },
+                "layout_features_1": {
+                    "key": "layout_features_1",
+                    "name": "features-1",
+                    "label": "Features Section",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_features_section_title",
+                            "label": "Section Title",
+                            "name": "section_title",
+                            "type": "text",
+                            "instructions": "Main title for the features section",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Our Amazing Features",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_features_section_subtitle",
+                            "label": "Section Subtitle",
+                            "name": "section_subtitle",
+                            "type": "textarea",
+                            "instructions": "Optional subtitle or description for the features section",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Discover what makes our product special...",
+                            "maxlength": "",
+                            "rows": 3,
+                            "new_lines": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_features_list",
+                            "label": "Features",
+                            "name": "features",
+                            "type": "repeater",
+                            "instructions": "Add individual features (recommended: 3-6 features)",
+                            "required": 0,
+                            "layout": "block",
+                            "min": 1,
+                            "max": 12,
+                            "collapsed": "field_feature_title",
+                            "button_label": "Add Feature",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_feature_icon",
+                                    "label": "Feature Icon",
+                                    "name": "icon",
+                                    "type": "image",
+                                    "instructions": "Upload an icon or image for this feature",
+                                    "required": 0,
+                                    "return_format": "array",
+                                    "library": "all",
+                                    "min_width": "",
+                                    "min_height": "",
+                                    "min_size": "",
+                                    "max_width": "200",
+                                    "max_height": "200",
+                                    "max_size": "",
+                                    "mime_types": "jpg,jpeg,png,gif,svg,webp",
+                                    "preview_size": "thumbnail",
+                                    "wrapper": {
+                                        "width": "30",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_features_list"
+                                },
+                                {
+                                    "key": "field_feature_title",
+                                    "label": "Feature Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "Name of this feature",
+                                    "required": 1,
+                                    "default_value": "",
+                                    "placeholder": "Feature Name",
+                                    "maxlength": 100,
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_features_list"
+                                },
+                                {
+                                    "key": "field_feature_description",
+                                    "label": "Feature Description",
+                                    "name": "description",
+                                    "type": "textarea",
+                                    "instructions": "Brief description of this feature",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "placeholder": "Describe what this feature does...",
+                                    "maxlength": 300,
+                                    "rows": 3,
+                                    "new_lines": "",
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_features_list"
+                                }
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_render_template": "src\/page-builder\/features\/features-1\/template.php",
+                    "acfe_flexible_render_style": "src\/page-builder\/features\/features-1\/styles.css",
+                    "acfe_flexible_render_script": "src\/page-builder\/features\/features-1\/script.js",
+                    "acfe_flexible_category": "Content Sections",
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_layout_locations": []
+                },
+                "layout_team_1": {
+                    "key": "layout_team_1",
+                    "name": "team-1",
+                    "label": "Team Section",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_team_section_title",
+                            "label": "Section Title",
+                            "name": "section_title",
+                            "type": "text",
+                            "instructions": "Main title for the team section",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Meet Our Team",
+                            "maxlength": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_team_section_subtitle",
+                            "label": "Section Subtitle",
+                            "name": "section_subtitle",
+                            "type": "textarea",
+                            "instructions": "Optional subtitle or description for the team section",
+                            "required": 0,
+                            "default_value": "",
+                            "placeholder": "Get to know the people behind our success...",
+                            "maxlength": "",
+                            "rows": 3,
+                            "new_lines": "",
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_team_members",
+                            "label": "Team Members",
+                            "name": "team_members",
+                            "type": "repeater",
+                            "instructions": "Add team members (recommended: 3-8 members)",
+                            "required": 0,
+                            "layout": "block",
+                            "min": 1,
+                            "max": 12,
+                            "collapsed": "field_member_name",
+                            "button_label": "Add Team Member",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_member_photo",
+                                    "label": "Member Photo",
+                                    "name": "photo",
+                                    "type": "image",
+                                    "instructions": "Upload a photo of the team member",
+                                    "required": 0,
+                                    "return_format": "array",
+                                    "library": "all",
+                                    "min_width": "",
+                                    "min_height": "",
+                                    "min_size": "",
+                                    "max_width": "800",
+                                    "max_height": "800",
+                                    "max_size": "",
+                                    "mime_types": "jpg,jpeg,png,gif,webp",
+                                    "preview_size": "medium",
+                                    "wrapper": {
+                                        "width": "30",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                },
+                                {
+                                    "key": "field_member_name",
+                                    "label": "Name",
+                                    "name": "name",
+                                    "type": "text",
+                                    "instructions": "Full name of the team member",
+                                    "required": 1,
+                                    "default_value": "",
+                                    "placeholder": "John Doe",
+                                    "maxlength": 100,
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                },
+                                {
+                                    "key": "field_member_position",
+                                    "label": "Position",
+                                    "name": "position",
+                                    "type": "text",
+                                    "instructions": "Job title or position",
+                                    "required": 1,
+                                    "default_value": "",
+                                    "placeholder": "Senior Developer",
+                                    "maxlength": 100,
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                },
+                                {
+                                    "key": "field_member_bio",
+                                    "label": "Bio",
+                                    "name": "bio",
+                                    "type": "textarea",
+                                    "instructions": "Brief biography or description",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "placeholder": "Brief description of experience and expertise...",
+                                    "maxlength": 500,
+                                    "rows": 3,
+                                    "new_lines": "",
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                },
+                                {
+                                    "key": "field_member_email",
+                                    "label": "Email",
+                                    "name": "email",
+                                    "type": "email",
+                                    "instructions": "Contact email (optional)",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "placeholder": "john@company.com",
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                },
+                                {
+                                    "key": "field_member_linkedin",
+                                    "label": "LinkedIn URL",
+                                    "name": "linkedin",
+                                    "type": "url",
+                                    "instructions": "LinkedIn profile URL (optional)",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "placeholder": "https:\/\/linkedin.com\/in\/johndoe",
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "parent_repeater": "field_team_members"
+                                }
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_render_template": "src\/page-builder\/team\/team-1\/template.php",
+                    "acfe_flexible_render_style": "src\/page-builder\/team\/team-1\/styles.css",
+                    "acfe_flexible_render_script": "src\/page-builder\/team\/team-1\/script.js",
+                    "acfe_flexible_category": "Team Sections",
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_layout_locations": []
+                }
+            },
+            "min": "",
+            "max": "",
+            "button_label": "Add Section",
+            "acfe_flexible_hide_empty_message": false,
+            "acfe_flexible_empty_message": "",
+            "acfe_flexible_layouts_placeholder": false,
+            "acfe_flexible_layouts_state": false,
+            "acfe_flexible_grid_container": false
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "left",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Build custom page layouts with flexible content sections.",
+    "show_in_rest": 0,
+    "acfe_autosync": [
+        "json"
+    ],
+    "acfe_form": 0,
+    "acfe_display_title": "",
+    "acfe_meta": "",
+    "acfe_note": "",
+    "modified": 1756538193
+}

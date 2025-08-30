@@ -1,0 +1,226 @@
+{
+    "key": "layout_features_1",
+    "name": "features-1",
+    "label": "Features Section",
+    "display": "block",
+    "category": "Content Sections",
+    "sub_fields": [
+        {
+            "key": "field_features_section_title",
+            "label": "Section Title",
+            "name": "section_title",
+            "type": "text",
+            "instructions": "Main title for the features section",
+            "required": 0,
+            "default_value": "",
+            "placeholder": "Our Amazing Features",
+            "maxlength": "",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_features_section_subtitle",
+            "label": "Section Subtitle",
+            "name": "section_subtitle",
+            "type": "textarea",
+            "instructions": "Optional subtitle or description for the features section",
+            "required": 0,
+            "default_value": "",
+            "placeholder": "Discover what makes our product special...",
+            "maxlength": "",
+            "rows": 3,
+            "new_lines": "",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_features_list",
+            "label": "Features",
+            "name": "features",
+            "type": "repeater",
+            "instructions": "Add individual features (recommended: 3-6 features)",
+            "required": 0,
+            "layout": "block",
+            "min": 1,
+            "max": 12,
+            "collapsed": "field_feature_title",
+            "button_label": "Add Feature",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_feature_icon",
+                    "label": "Feature Icon",
+                    "name": "icon",
+                    "type": "group",
+                    "instructions": "Upload an icon or image for this feature",
+                    "required": 0,
+                    "layout": "block",
+                    "acfe_seamless_style": 0,
+                    "acfe_group_modal": 0,
+                    "sub_fields": [
+                        {
+                            "key": "field_feature_icon_type",
+                            "label": "Type",
+                            "name": "type",
+                            "type": "radio",
+                            "instructions": "",
+                            "required": 0,
+                            "choices": {
+                                "Media Select": "Media Select",
+                                "Relative Path": "Relative Path",
+                                "External Url": "External Url"
+                            },
+                            "default_value": "",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "other_choice": 0,
+                            "layout": "vertical",
+                            "save_other_choice": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_feature_icon_select",
+                            "label": "Select",
+                            "name": "select",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_feature_icon_type",
+                                        "operator": "==contains",
+                                        "value": "Media Select"
+                                    }
+                                ]
+                            ],
+                            "return_format": "array",
+                            "library": "all",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "200",
+                            "max_height": "200",
+                            "max_size": "",
+                            "mime_types": "jpg,jpeg,png,gif,svg,webp",
+                            "preview_size": "thumbnail",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_feature_icon_path",
+                            "label": "Path",
+                            "name": "path",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_feature_icon_type",
+                                        "operator": "==contains",
+                                        "value": "Path"
+                                    }
+                                ]
+                            ],
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_feature_icon_external",
+                            "label": "External Media",
+                            "name": "external_media",
+                            "type": "url",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_feature_icon_type",
+                                        "operator": "==contains",
+                                        "value": "External Url"
+                                    }
+                                ]
+                            ],
+                            "default_value": "",
+                            "placeholder": "",
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            }
+                        }
+                    ],
+                    "wrapper": {
+                        "width": "30",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_features_list"
+                },
+                {
+                    "key": "field_feature_title",
+                    "label": "Feature Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "Name of this feature",
+                    "required": 1,
+                    "default_value": "",
+                    "placeholder": "Feature Name",
+                    "maxlength": 100,
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_features_list"
+                },
+                {
+                    "key": "field_feature_description",
+                    "label": "Feature Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "instructions": "Brief description of this feature",
+                    "required": 0,
+                    "default_value": "",
+                    "placeholder": "Describe what this feature does...",
+                    "maxlength": 300,
+                    "rows": 3,
+                    "new_lines": "",
+                    "wrapper": {
+                        "width": "35",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_features_list"
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "min": "",
+    "max": ""
+}

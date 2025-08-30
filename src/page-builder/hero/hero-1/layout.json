@@ -1,0 +1,238 @@
+{
+    "key": "layout_hero_1",
+    "name": "hero-1",
+    "label": "Hero Section",
+    "display": "block",
+    "category": "Hero Sections",
+    "sub_fields": [
+        {
+            "key": "field_hero_promo_text",
+            "label": "Promo Text",
+            "name": "promo_text",
+            "type": "text",
+            "instructions": "Optional promotional text that appears above the title",
+            "required": 0,
+            "default_value": "✨ Your Website Builder",
+            "placeholder": "✨ Your Website Builder",
+            "maxlength": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero_title",
+            "label": "Title",
+            "name": "title",
+            "type": "text",
+            "instructions": "Main hero headline",
+            "required": 1,
+            "default_value": "Build Amazing Websites Fast",
+            "placeholder": "Amazing Product Title",
+            "maxlength": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero_subheader",
+            "label": "Subheader",
+            "name": "subheader",
+            "type": "textarea",
+            "instructions": "Supporting text that appears below the title",
+            "required": 0,
+            "default_value": "Create stunning websites with our powerful page builder. Drag, drop, and customize your way to the perfect design in minutes, not hours.",
+            "placeholder": "Brief description of your product or service...",
+            "maxlength": "",
+            "rows": 3,
+            "new_lines": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero_buttons",
+            "label": "Call-to-Action Buttons",
+            "name": "buttons",
+            "type": "repeater",
+            "instructions": "Add action buttons (recommended: 1-2 buttons)",
+            "required": 0,
+            "layout": "table",
+            "min": 0,
+            "max": 3,
+            "collapsed": "",
+            "button_label": "Add Button",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_hero_button_text",
+                    "label": "Button Text",
+                    "name": "text",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "default_value": "Get Started",
+                    "placeholder": "Get Started",
+                    "maxlength": 50,
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_hero_buttons"
+                },
+                {
+                    "key": "field_hero_button_link",
+                    "label": "Button URL",
+                    "name": "link",
+                    "type": "url",
+                    "instructions": "",
+                    "required": 1,
+                    "default_value": "#get-started",
+                    "placeholder": "https://example.com",
+                    "wrapper": {
+                        "width": "50",
+                        "class": "",
+                        "id": ""
+                    },
+                    "parent_repeater": "field_hero_buttons"
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_hero_image",
+            "label": "Hero Image",
+            "name": "image",
+            "type": "group",
+            "instructions": "Upload an image to display alongside the hero content",
+            "required": 0,
+            "layout": "block",
+            "acfe_seamless_style": 0,
+            "acfe_group_modal": 0,
+            "sub_fields": [
+                {
+                    "key": "field_hero_image_type",
+                    "label": "Type",
+                    "name": "type",
+                    "type": "radio",
+                    "instructions": "",
+                    "required": 0,
+                    "choices": {
+                        "Media Select": "Media Select",
+                        "Relative Path": "Relative Path",
+                        "External Url": "External Url"
+                    },
+                    "default_value": "Relative Path",
+                    "return_format": "value",
+                    "allow_null": 0,
+                    "other_choice": 0,
+                    "layout": "vertical",
+                    "save_other_choice": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_hero_image_select",
+                    "label": "Select",
+                    "name": "select",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_hero_image_type",
+                                "operator": "==contains",
+                                "value": "Media Select"
+                            }
+                        ]
+                    ],
+                    "return_format": "array",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "preview_size": "medium",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_hero_image_path",
+                    "label": "Path",
+                    "name": "path",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_hero_image_type",
+                                "operator": "==contains",
+                                "value": "Path"
+                            }
+                        ]
+                    ],
+                    "default_value": "/wp-content/themes/blocksy-child/src/assets/placeholders/background.jpeg",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                },
+                {
+                    "key": "field_hero_image_external",
+                    "label": "External Media",
+                    "name": "external_media",
+                    "type": "url",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_hero_image_type",
+                                "operator": "==contains",
+                                "value": "External Url"
+                            }
+                        ]
+                    ],
+                    "default_value": "",
+                    "placeholder": "",
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    }
+                }
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "min": "",
+    "max": ""
+}

@@ -1,0 +1,261 @@
+/* Features Component Styles with CSS Variables and Animations */
+.features-1 {
+  /* CSS Custom Properties */
+  --features-bg-color: #ffffff;
+  --features-text-color: #1a1a1a;
+  --features-accent-color: #3b82f6;
+  --features-border-color: #e5e7eb;
+  --features-hover-color: #f8fafc;
+  --features-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --features-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  
+  /* Layout Variables */
+  --features-padding: 80px 0;
+  --features-gap: 2rem;
+  --features-border-radius: 12px;
+  --features-max-width: 1200px;
+  
+  /* Animation Variables */
+  --features-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --features-animation-duration: 0.6s;
+  --features-animation-easing: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.features-section {
+  padding: var(--features-padding);
+  background-color: var(--features-bg-color);
+  color: var(--features-text-color);
+}
+
+.features-section .container {
+  max-width: var(--features-max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Header Styles */
+.features-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: var(--features-transition);
+}
+
+.features-header.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.features-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--features-text-color);
+}
+
+.features-subtitle {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Grid Styles */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--features-gap);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: var(--features-transition);
+}
+
+.features-grid.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Feature Item Styles */
+.feature-item {
+  background: var(--features-bg-color);
+  border: 1px solid var(--features-border-color);
+  border-radius: var(--features-border-radius);
+  padding: 2rem;
+  text-align: center;
+  transition: var(--features-transition);
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  box-shadow: var(--features-shadow);
+}
+
+.feature-item.animate {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.feature-item:hover {
+  background: var(--features-hover-color);
+  box-shadow: var(--features-shadow-hover);
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* Feature Icon Styles */
+.feature-icon {
+  margin-bottom: 1.5rem;
+}
+
+.feature-icon img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: var(--features-transition);
+}
+
+.feature-icon-placeholder {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto;
+  color: var(--features-accent-color);
+  transition: var(--features-transition);
+}
+
+.feature-icon-placeholder svg {
+  width: 100%;
+  height: 100%;
+}
+
+.feature-item:hover .feature-icon img,
+.feature-item:hover .feature-icon-placeholder {
+  transform: scale(1.1) rotate(5deg);
+}
+
+/* Feature Content Styles */
+.feature-content {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: var(--features-transition);
+}
+
+.feature-item.animate .feature-content {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.1s;
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+  color: var(--features-text-color);
+}
+
+.feature-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .features-1 {
+    --features-padding: 60px 0;
+    --features-gap: 1.5rem;
+  }
+  
+  .features-title {
+    font-size: 2rem;
+  }
+  
+  .features-header {
+    margin-bottom: 3rem;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .feature-item {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .features-1 {
+    --features-padding: 40px 0;
+  }
+  
+  .features-title {
+    font-size: 1.75rem;
+  }
+  
+  .features-subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .features-1 {
+    --features-bg-color: #1f2937;
+    --features-text-color: #f9fafb;
+    --features-border-color: #374151;
+    --features-hover-color: #374151;
+    --features-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    --features-shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Utility Classes for Enhanced Animations */
+.features-1.bounce-animation .feature-item.animate {
+  animation: bounceIn var(--features-animation-duration) var(--features-animation-easing) both;
+}
+
+.features-1.scale-animation .feature-item.animate {
+  animation: scaleIn var(--features-animation-duration) var(--features-animation-easing) both;
+}
